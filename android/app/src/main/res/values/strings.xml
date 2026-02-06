@@ -1,3 +1,5 @@
 <resources>
     <string name="app_name">RNOtaUpdate</string>
+    <string name="StallionProjectId">698528854513b9def857c5ba</string>
+    <string name="StallionAppToken">spb_dY76GvZdjWZD6jh5EbiKzPqumdUVCZ4KijvZH6gci3</string>
 </resources>

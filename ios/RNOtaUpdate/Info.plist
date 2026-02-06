@@ -8,6 +8,10 @@
 	<string>en</string>
 	<key>CFBundleDisplayName</key>
 	<string>RNOtaUpdate</string>
+	<key>StallionProjectId</key>
+  <string>698528854513b9def857c5ba</string>
+  <key>StallionAppToken</key>
+  <string>spb_dY76GvZdjWZD6jh5EbiKzPqumdUVCZ4KijvZH6gci3</string>
 	<key>CFBundleExecutable</key>
 	<string>$(EXECUTABLE_NAME)</string>
 	<key>CFBundleIdentifier</key>
